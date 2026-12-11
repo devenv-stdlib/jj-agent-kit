@@ -101,8 +101,11 @@ python3 evals/run_evals.py --json          # machine-readable report
 
 Exit code is 0 only if every selected task passes - usable in CI.
 
-## Versioning
+## License
 
+MIT - see [LICENSE](LICENSE).
+
+## Versioning
 The kit is pinned to **jj 0.48**. jj's CLI changes between releases (for example,
 `ui.editor` is a list in 0.48; `jj split` takes filesets, not `-m`). When
 upgrading jj: regenerate `docs/`, update `PINNED_VERSION` in `scripts/retrieve.py`,
